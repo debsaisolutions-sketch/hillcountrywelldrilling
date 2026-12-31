@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://hillcountrywelldrilling.com/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://hillcountrywelldrilling.com/blog/index.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -147,6 +147,12 @@
   <url>
     <loc>https://hillcountrywelldrilling.com/blog/submersible-well-pump-failure-signs-in-the-texas-hill-country-what-to-check-before-you-lose-water.html</loc>
     <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://hillcountrywelldrilling.com/blog/well-water-smells-like-rotten-eggs-in-the-texas-hill-country-hydrogen-sulfide-water-heaters-and-what-to-test.html</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
